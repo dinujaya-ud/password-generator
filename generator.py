@@ -20,3 +20,6 @@ for char in range(1, nr_numbers + 1):
 for char in range(1, nr_symbols + 1):
     password.append(random.choice(symbols))
 
+random.shuffle(password)
+
+print(password)
