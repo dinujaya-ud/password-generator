@@ -22,4 +22,6 @@ for char in range(1, nr_symbols + 1):
 
 random.shuffle(password)
 
-print(password)
+password = "".join(password)
+
+# print(f"password")
