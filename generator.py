@@ -24,4 +24,4 @@ random.shuffle(password)
 
 password = "".join(password)
 
-# print(f"password")
+print(f"Your password is: {password}")
